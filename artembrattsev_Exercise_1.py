@@ -3,7 +3,7 @@ def get_tickets_remaining(remaining_tickets):
 
     print("Tickets remaining:", remaining_tickets)
 
-    tickets = int(input("How many tickets would you like to buy? (1-4): "))
+    tickets = int(input("How many cinema tickets would you like to purchase? (1-4): ")) # updated question, specifying that customer buys specificly cinema tickets
 
     # Check if the number is valid
     if tickets < 1 or tickets > 4:
@@ -21,8 +21,8 @@ def get_tickets_remaining(remaining_tickets):
 # Controls ticket selling process
 def main():
 
-    total_tickets = 20
-    buyers = 0
+    total_tickets = 10 # ticket count decreased from 20 to 10
+    buyer_count = 0 # variable buyer reassigned as buyers_count
 
     # Loop until all tickets are sold
     while total_tickets > 0:
@@ -32,14 +32,14 @@ def main():
         # Only count valid purchases
         if tickets_bought > 0:
             total_tickets = total_tickets - tickets_bought
-            buyers = buyers + 1
+            buyer_count = buyer_count + 1
 
             print("Purchase successful.")
             print("Tickets left:", total_tickets)
             print()
 
     print("All tickets have been sold.")
-    print("Total number of buyers:", buyers)
+    print("Total number of buyers:", buyer_count) # changed from buyers to buyers count
 
 
 # Call the main function
